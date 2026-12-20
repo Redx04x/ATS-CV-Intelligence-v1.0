@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { validateCv } from '../scripts/validate-cv.mjs';
 
-test('accepts a structurally valid CV without warnings', () => {
+test('accepts a structurally valid CV and reports only the optional summary suggestion', () => {
   const result = validateCv({
     personal: { name: 'Samira Example', email: 'samira@example.com' },
     experiences: [{
@@ -17,7 +17,9 @@ test('accepts a structurally valid CV without warnings', () => {
     languages: [{ language: 'French', level: 'B2' }],
   });
   assert.equal(result.valid, true);
-  assert.equal(result.issueCount, 0);
+  assert.equal(result.summary.errors, 0);
+  assert.equal(result.summary.warnings, 0);
+  assert.equal(result.summary.suggestions, 1);
 });
 
 test('reports missing candidate name and contact as warnings', () => {
