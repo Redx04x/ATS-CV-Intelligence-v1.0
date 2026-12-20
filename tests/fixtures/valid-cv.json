@@ -1,0 +1,20 @@
+{
+  "personal": { "name": "Samira Example", "email": "samira@example.com" },
+  "experiences": [
+    {
+      "title": "Logistics Intern",
+      "company": "Example Logistics",
+      "startDate": "2025-03",
+      "endDate": "2025-05",
+      "description": "Supported inventory counts and order preparation."
+    }
+  ],
+  "education": [
+    { "degree": "Diploma in Logistics", "institution": "Example Institute" }
+  ],
+  "skills": ["Inventory control", "Excel"],
+  "languages": [
+    { "language": "French", "level": "B2" },
+    { "language": "English", "level": "B1" }
+  ]
+}

@@ -1,0 +1,25 @@
+name: CV validation tests
+
+on:
+  push:
+    branches:
+      - main
+      - feature/v1.1-cv-validation
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run validator tests
+        run: node --test tests/validate-cv.test.mjs
+      - name: Validate sample CV
+        run: node scripts/validate-cv.mjs tests/fixtures/valid-cv.json

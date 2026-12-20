@@ -1,30 +1,48 @@
 # ATS-readability and CV evaluation methodology
 
-This is an editorial checklist, not a replica of any proprietary applicant tracking system.
+This is an evidence-based editorial framework, not a replica of any proprietary applicant tracking system. Different ATS products parse and rank documents differently; never claim a universal ATS score.
 
-## 1. Document readability
-- Prefer a clear, conventional reading order.
-- Use recognizable headings such as Professional Summary / Profil, Work Experience / Expérience professionnelle, Education / Formation, Skills / Compétences, Languages / Langues, and Certifications.
-- Avoid placing essential information only in headers, footers, icons, images, charts, or decorative shapes.
-- Prefer selectable text over scanned image-only pages.
-- Use consistent date formats and unambiguous month/year ranges.
-- Avoid complex multi-column layouts, nested tables, text boxes, and unusual reading order when machine readability is a priority.
+## 1. Separate technical readability from candidate suitability
 
-## 2. Content completeness
-Check whether relevant sections are present and whether entries contain useful details:
-- Experience: role, employer, location if relevant, dates, responsibilities and evidence of contribution.
-- Education: qualification, institution, dates and specialization where relevant.
-- Skills: concrete technical skills and tools, separated from broad personal qualities where useful.
-- Languages: language and honest proficiency level.
-- Certifications/projects: title, issuer or context, date where available, and relevant evidence.
+Assess these dimensions independently:
 
-Do not penalize a candidate for omitting information that is not relevant or appropriate to their circumstances.
+- **Text extraction:** Is the text selectable and in a sensible reading order? If only a screenshot or scan is available, disclose that parsing confidence is limited.
+- **Structure:** Are section headings recognizable and content grouped logically?
+- **Completeness:** Are relevant details present for the target role? Do not treat optional sections as mandatory.
+- **Consistency:** Are dates, titles, tense, punctuation and formatting coherent?
+- **Relevance:** Does the CV provide evidence for the target role's requirements?
+- **Evidence quality:** Are responsibilities and achievements specific and supported?
 
-## 3. Consistency
-Check chronology, date formats, punctuation, capitalization, tense, bullet style, section naming, and location formatting. Flag overlapping or unexplained dates only when they are genuinely relevant; do not assume an overlap is an error.
+A CV can be readable by software yet poorly matched to a role. It can also be highly relevant but difficult to parse. Do not collapse these into one unexplained score.
 
-## 4. Evidence and impact
-Prefer concrete descriptions over generic claims. A strong bullet may explain an action, task scope, tools or methods, and a verified outcome. Metrics are useful only when supplied or confirmed by the candidate.
+## 2. Technical checks
 
-## 5. Indicative rating
-If the user asks for a score, provide a transparent rubric-based score (for example, 0–5 for readability, relevance, evidence, structure, and consistency). Explain the rubric and evidence. Do not label it an actual ATS score or imply that a score predicts an interview.
+Prefer selectable text, a simple reading order, conventional headings and consistent date formats. Essential information should not exist only in images, icons, charts, headers, footers or decorative shapes. Complex columns and text boxes can create extraction-order risks; describe these as risks, not guaranteed parsing failures.
+
+## 3. Content checks
+
+For each relevant experience, look for role, organization, dates, scope and concrete contribution. For education, look for qualification, institution and dates where available. For skills, distinguish specific tools and methods from generic personal qualities. Languages should use the candidate's stated level; use CEFR labels only when the candidate supplies a basis.
+
+Students and career changers must not be penalized simply for having limited or no employment history. Projects, internships, education and relevant activities can provide evidence.
+
+## 4. Job-description matching
+
+Break the vacancy into requirements and classify each as mandatory, preferred or contextual. Map each requirement to a direct CV excerpt. Use four statuses:
+
+- **Demonstrated:** explicit evidence is present.
+- **Partially demonstrated:** related evidence exists but does not fully establish the requirement.
+- **Not evidenced:** no supporting information was found in the supplied CV.
+- **Unclear:** wording or context is insufficient to decide.
+
+"Not evidenced" does not mean the candidate lacks the skill. Ask before adding it.
+
+## 5. Transparent rating rubric
+
+Only provide a score when requested. Use a clearly labelled editorial score, not an ATS score. A suggested 0–5 rubric:
+
+- Readability and structure (0–5)
+- Relevance to target role (0–5; mark N/A without a vacancy)
+- Evidence and specificity (0–5)
+- Consistency and completeness (0–5)
+
+Explain each rating with evidence and disclose limitations. Do not convert the result into a hiring probability or promise selection.
